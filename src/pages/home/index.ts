@@ -1,0 +1,15 @@
+export { HomePage } from './HomePage';
+export { HeroSection } from './HeroSection';
+export { AboutPreviewSection } from './AboutPreviewSection';
+export { ServicesSection } from './ServicesSection';
+export { IndustriesSection } from './IndustriesSection';
+export { AISection } from './AISection';
+export { StatsSection } from './StatsSection';
+export { ResearchSection } from './ResearchSection';
+export { TestimonialsSection } from './TestimonialsSection';
+export { PartnersSection } from './PartnersSection';
+export { NewsSection } from './NewsSection';
+export { BlogSection } from './BlogSection';
+export { NewsletterSection } from './NewsletterSection';
+export { FAQSection } from './FAQSection';
+export { CTASection } from './CTASection';

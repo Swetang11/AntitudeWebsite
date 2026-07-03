@@ -1,0 +1,11 @@
+export { HomePage } from './home';
+export { AboutPage } from './about';
+export { ServicesPage, ServiceDetailPage } from './services';
+export { ResearchPage, ResearchDetailPage } from './research';
+export { NewsPage, NewsDetailPage } from './news';
+export { BlogPage, BlogDetailPage } from './blog';
+export { CareersPage, JobDetailPage } from './careers';
+export { PartnersPage } from './partners';
+export { ContactPage } from './contact';
+export { PrivacyPolicyPage, TermsPage } from './legal';
+export { NotFoundPage } from './not-found';

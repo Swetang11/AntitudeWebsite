@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antitude.com/sitemap.xml
+
+# Disallow admin paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+
+# Allow all public content
+Allow: /about
+Allow: /services
+Allow: /research
+Allow: /news
+Allow: /blog
+Allow: /careers
+Allow: /partners
+Allow: /contact

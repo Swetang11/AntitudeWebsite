@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --surface: 255 255 255;
+    --surface-muted: 248 250 252;
+    --foreground: 15 23 42;
+    --foreground-muted: 100 116 139;
+    --card: 255 255 255;
+    --card-border: 226 232 240;
+    --ring-offset: 255 255 255;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --surface: 15 23 42;
+    --surface-muted: 2 6 23;
+    --foreground: 241 245 249;
+    --foreground-muted: 148 163 184;
+    --card: 15 23 42;
+    --card-border: 51 65 85;
+    --ring-offset: 15 23 42;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased;
+    background-color: rgb(var(--surface));
+    color: rgb(var(--foreground));
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  *,
+  ::before,
+  ::after {
+    border-color: rgb(var(--card-border));
+  }
+
+  ::selection {
+    @apply bg-primary-100 text-primary-900 dark:bg-primary-900/30 dark:text-primary-100;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply rounded-2xl border shadow-soft transition-all;
+    @apply dark:shadow-none dark:ring-1 dark:ring-secondary-700/60;
+    background-color: rgb(var(--card));
+    color: rgb(var(--foreground));
+    border-color: rgb(var(--card-border));
+  }
+
+  .prose {
+    @apply text-secondary-700 dark:text-secondary-300;
+  }
+
+  .prose h1, .prose h2, .prose h3, .prose h4 {
+    @apply text-secondary-900 dark:text-white font-semibold;
+  }
+
+  .prose a {
+    @apply text-primary-600 dark:text-primary-400 hover:underline;
+  }
+
+  .prose ul {
+    @apply list-disc ml-4;
+  }
+
+  .prose li {
+    @apply mb-2;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,14 @@
+export { AdminDashboardPage } from './AdminDashboardPage';
+export { UserManagementPage } from './UserManagementPage';
+export { ContentApprovalPage } from './ContentApprovalPage';
+export { ConfigurationPage } from './ConfigurationPage';
+export { BlogManagementPage } from './BlogManagementPage';
+export { NewsManagementPage } from './NewsManagementPage';
+export { ResearchManagementPage } from './ResearchManagementPage';
+export { PagesManagementPage } from './PagesManagementPage';
+export { SEOManagementPage } from './SEOManagementPage';
+export { LeadTrackingPage } from './LeadTrackingPage';
+export { AnalyticsPage } from './AnalyticsPage';
+export { CareersManagementPage } from './CareersManagementPage';
+export { PartnersManagementPage } from './PartnersManagementPage';
+export { LearningManagementPage } from './LearningManagementPage';
